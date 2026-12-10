@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "triple-triad-tracker"
+version = "0.1.0"
+description = "Local-first CLI for FFXIV players to track Triple Triad cards won, opponents, and rules matches with JSON storage and CSV export."
+requires-python = ">=3.9"
+authors = [{ name = "Asdale Dynamics, LLC" }]
+license = { text = "MIT" }
+
+[project.scripts]
+triple_triad = "triple_triad.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["triple_triad*"]
